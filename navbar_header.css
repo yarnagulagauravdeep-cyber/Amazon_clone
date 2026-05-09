@@ -1,0 +1,323 @@
+*{
+    margin:0;
+    font-family: Arial;
+    box-sizing: border-box ;
+}
+.navbar{
+    height:60px;
+    background-color: #131921;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    cursor:pointer;
+    flex-wrap: nowrap;
+    overflow:hidden;
+}
+.logo{
+    height:55px;
+    width:110px;
+    background-image: url(amazon_logo.png);
+    background-size:cover;
+    margin-right: 1px;
+}
+.border{
+    border:1px solid transparent;
+    transition: border-color 0.3s ease;
+}
+.border:hover{
+    border-color:white;
+}
+.address{
+    color: white;
+    height:55px;
+    width:90px;
+    border:1px solid transparent;
+    align-items: center;
+    justify-content: center;
+    transition:border-color 0.3s ease;
+    margin-right: 10px;
+}
+.address:hover{
+    border:1px solid white;
+}
+.add1{
+    font-family: 'Roboto', Arial, sans-serif;
+    font-size:0.8rem;
+    align-items: center;
+    color:#ccc;
+    padding-top:10px;
+    padding-left: 20px;
+}
+.add2{
+    display:flex;
+    align-items: center;
+}
+.nav-search{
+    display: flex;
+    width:620px;
+    height:40px;
+    background-color: pink;
+    border-radius: 4px;
+    justify-content: space-evenly;
+    margin-right: 13px;
+}
+.option{
+    background-color:#f3f3f3;
+    width:50px;
+    text-align: center;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    border:none;
+    height:40px;
+}
+.search{
+    width:100%;
+    font-size: 1rem;
+    border: none;
+}
+.searchicon{
+    background-color:#febd69;
+    width:45px;
+    height:40px;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+}
+.nav-signin{
+    color: white;
+    height:55px;
+    width:160px;
+    align-items: center;
+    justify-content: center;
+    border:1px solid transparent;
+    transition: border-color 0.3s ease;
+}
+.nav-signin:hover{
+    border: 1px solid white;
+}
+.signin1{
+    height:28px;
+    font-size: 12px;
+    width:100%;
+    font-family: inherit;
+    padding:15px 5px 0px 5px;
+}
+.signin2{
+    height:27px;
+    width:100%;
+    font-family: inherit;
+}
+.select1{
+    background-color:#131921 ;
+    color:white;
+    font-size: 14px;
+    font-weight: bold;
+    border:1px solid #131921;
+}
+.return{
+    height:55px;
+    width:107px;
+    border:1px solid transparent;
+    transition: border-color 0.3s ease;
+    color:white;
+    text-align: center;
+    align-items: center;
+}
+.return:hover{
+    border:1px solid white;
+}
+.return1{
+    font-family: inherit;
+    height:28px;
+    font-size: 12px;
+    width:100%;
+    padding-top: 15px;
+    padding-right:21px;
+}
+.return2{
+    font-family: inherit;
+    height:27px;
+    font-weight: bold;
+    font-size:14px ;
+    width:100px;
+    padding-left: 1px;
+}
+.cart-logo{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    height:55px;
+    width:60px;
+    border:1px solid transparent;
+    transition:border-color 0.3s ease;
+    margin-right: 10px;
+}
+.cart-logo:hover{
+    border:1px solid white;
+}
+.lang-icon{
+    height:55px;
+    width:150px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color:white;
+    border:1px solid transparent;
+    transition: border-color 0.3s ease;
+}
+.lang-icon:hover{
+    border:1px solid white;
+}
+.lang1{
+    background-color: #131921;
+    border:none;
+    color:white;
+    font-size: 15px;
+}
+.panel{
+    background-color: #232f3e;
+    height:39px;
+    display: flex;
+    align-items: center;
+}
+.nav-left{
+    height:100%;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    border:1px solid transparent;
+    transition: border-color 0.3s ease;
+    width:60px;
+}
+.nav-left:hover{
+    border:1px solid white;
+}
+.panel-All{
+    padding-top: 9px;
+    height:100%;
+}
+.All-para{
+    padding-top: 10px;
+    height:100%;
+    color:white;
+    font-size: 15px;
+    font-weight: bold;
+}
+.nav-options{
+    width:900px;
+    height:100%;
+    margin-left:5px;
+    display: flex;
+    align-items: center;
+}
+.Deals{
+    display: flex;
+    align-items: center;
+    height: 100%;
+    width:110px;
+    padding-left: 4.5px;
+    font-size:15px;
+    font-weight: bold;
+    color: #ffffff;
+    border:1px solid transparent;
+    transition: border-color 0.3s ease;
+}
+.Deals:hover{
+    border:1px solid white;
+}
+.primevideo{
+    color:white;
+    width:97px;
+    height:100%;
+    margin-left:5px;
+}
+.primeborder{
+    padding-left:4px;
+    display:flex;
+    align-items: center;
+    height:100%;
+    font-size:15px;
+    font-weight: bold;
+    border:1px solid transparent;
+    transition:border-color 0.3s ease;
+}
+.primeborder:hover{
+    border:1px solid white;
+}
+.registry{
+    color:white;
+    font-size: 15px;
+    font-weight: bold;
+    height:100%;
+    width:75px;
+    display:flex;
+    margin-left:5px;
+    align-items: center;
+    padding-left: 6px;
+}
+.registry-border{
+    border:1px solid transparent;
+    transition:border-color 0.3s ease;
+}
+.registry-border:hover{
+    border:1px solid white;
+}
+.gift{
+    margin-left:5px;
+    font-size: 15px;
+    color:white;
+    font-weight:bold;
+    display:flex;
+    align-items: center;
+    height:100%;
+    width:83px;
+    padding-left: 4.3px;
+}
+.gift-border{
+    border:1px solid transparent;
+    transition:border-color 0.3s ease;
+}
+.gift-border:hover{
+    border:1px solid white;
+}
+.customer{
+    height:100%;
+    width:150px;
+    margin-left:5px;
+    font-size: 15px;
+    color:white;
+    font-weight:bold;
+    display: flex;
+    align-items: center;
+    padding-left: 10px;
+}
+.customer-border{
+    border:1px solid transparent;
+    transition:border-color 0.3s ease;
+}
+.customer-border:hover{
+    border:1px solid white;
+}
+.sell{
+    height:100%;
+    width:45px;
+    margin-left:5px;
+    font-size: 15px;
+    color:white;
+    font-weight:bold;
+    display: flex;
+    align-items: center;
+    padding-left: 8px;
+}
+.sell-border{
+    border:1px solid transparent;
+    transition:border-color 0.3s ease;
+}
+.sell-border:hover{
+    border:1px solid white;
+}

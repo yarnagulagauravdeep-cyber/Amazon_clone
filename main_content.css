@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #e3e6e6; /* Amazon background color */
+}
+
+/* Hero Section */
+.hero-section {
+    background-image: url("hero_image.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 380px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    /* Adding a gradient at the bottom so it fades into the background color */
+    mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 50%, rgba(0,0,0,0) 100%);
+    -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 60%, rgba(0,0,0,0) 100%);
+}
+
+.hero-message {
+    background-color: white;
+    color: black;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    width: 80%;
+    margin-bottom: 25px;
+    padding: 0 10px;
+    text-align: center;
+    z-index: 10;
+}
+
+.hero-message a {
+    color: #007185;
+    text-decoration: none;
+    margin-left: 5px;
+}
+
+.hero-message a:hover {
+    color: #c45500;
+    text-decoration: underline;
+}
+
+/* Shop Section Grid */
+.shop-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: transparent; /* Since the body handles the base gray */
+    padding: 20px;
+    margin-top: -150px; /* Overlap the hero image, like real Amazon */
+    z-index: 5;
+    position: relative;
+    gap: 20px;
+}
+
+/* Individual Content Box */
+.box {
+    background-color: white;
+    width: calc(25% - 20px); /* 4 items per row */
+    min-width: 250px; /* Responsive fallback */
+    height: 400px;
+    padding: 20px 0 15px; /* Add some spacing inside */
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+}
+
+.box:hover {
+    transform: scale(1.01);
+}
+
+.box-content {
+    margin-left: 1rem;
+    margin-right: 1rem;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.box-content h2 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #0f1111;
+}
+
+.box-img {
+    height: 250px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    flex-grow: 1; /* stretches to fill space */
+}
+
+.box-content p a {
+    color: #007185;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.box-content p a:hover {
+    color: #c45500;
+    text-decoration: underline;
+}
+
+/* Make it responsive */
+@media (max-width: 1200px) {
+    .box {
+        width: calc(33.333% - 20px); /* 3 items per row on medium screens */
+    }
+}
+
+@media (max-width: 900px) {
+    .box {
+        width: calc(50% - 20px); /* 2 items per row on small screens */
+    }
+    .hero-section {
+        height: 300px;
+    }
+}
+
+@media (max-width: 600px) {
+    .box {
+        width: 100%; /* 1 item per row on mobile */
+    }
+    .shop-section {
+        margin-top: 20px; /* Don't overlap on very small screens */
+    }
+}
+
